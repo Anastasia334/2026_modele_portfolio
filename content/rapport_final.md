@@ -6,6 +6,9 @@ Le canton des Grisons, situé dans le sud-est de la Suisse, constitue une régio
 
 L'objectif de ce projet est d'analyser la répartition spatiale des nuitées touristiques dans les communes du canton des Grisons en 2025 et d'examiner leur relation avec la densité des remontées mécaniques et des arrêts de transports publics.
 
+<img width="2138" height="1505" alt="image" src="https://github.com/user-attachments/assets/324b3a4a-5548-41c6-a551-052c04147ea2" />
+
+
 La question de recherche est la suivante :
 
 « Comment les communes des Grisons se répartissent-elles selon le nombre de nuitées touristiques en 2025, et dans quelle mesure cette répartition est-elle dépendante de la densité des remontées mécaniques et des arrêts de transports publics dans chaque commune ? »
