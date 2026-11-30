@@ -40,6 +40,9 @@ Enfin, les données relatives aux nuitées touristiques sont jointes aux donnée
 
 La régression linéaire multiple a été réalisée sur 39 communes disposant de données sur les nuitées touristiques. La variable dépendante est le logarithme du nombre de nuitées (`log_nuitees`), tandis que les variables explicatives sont la densité des remontées mécaniques et celle des arrêts de transports publics.
 
+<img width="1590" height="593" alt="image" src="https://github.com/user-attachments/assets/f78a8bbe-5931-4341-9ff6-d093af299347" />
+
+
 Le modèle présente un coefficient de détermination R² de 0,278 et un R² ajusté de 0,238. Il explique ainsi environ 27,8 % de la variabilité du logarithme des nuitées touristiques. Le test global du modèle est statistiquement significatif (p = 0,00286).
 
 La densité des remontées mécaniques présente une association positive et statistiquement significative avec les nuitées touristiques (coefficient = 4,5572 ; p = 0,0158). En revanche, l'association avec la densité des arrêts de transports publics n'est pas statistiquement significative (coefficient = 0,7411 ; p = 0,4009).
