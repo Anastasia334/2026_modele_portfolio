@@ -37,7 +37,7 @@ Variable transformée : Logarithme du nombre de nuitées
 
 ### Sources de données
 
-### Limites administratives des communes
+#### Limites administratives des communes
 
 - **Nom de la couche :** `source_tlm_hoheitsgebiet`
 - **Nom du jeu de données :** `swissBOUNDARIES3D`
@@ -48,7 +48,7 @@ Variable transformée : Logarithme du nombre de nuitées
 - **Système de coordonnées :** EPSG:2056
 - **Rôle :** Délimitation des communes du canton des Grisons.
 
-### Limites administratives du canton
+#### Limites administratives du canton
 
 - **Nom de la couche :** `source_tlm_kantonsgebiet_grisons`
 - **Nom du jeu de données :** `swissBOUNDARIES3D`
@@ -59,7 +59,7 @@ Variable transformée : Logarithme du nombre de nuitées
 - **Système de coordonnées :** EPSG:2056
 - **Rôle :** Délimitation du canton des Grisons et définition du domaine d'étude.
 
-### Remontées mécaniques
+#### Remontées mécaniques
 
 - **Nom de la couche :** `source_remontees`
 - **Nom du jeu de données :** `transport_winter_2056`
@@ -71,7 +71,7 @@ Variable transformée : Logarithme du nombre de nuitées
 - **Types retenus :** `aerial_cableway`, `cable_car`, `chairlift`, `skilift`
 - **Rôle :** Localisation des remontées mécaniques et calcul de leur densité par commune.
 
-### Nuitées touristiques
+#### Nuitées touristiques
 
 - **Nom de la couche :** `source_nuitee`
 - **Nom du jeu de données :** `dvs_awt_econ_20250203`
@@ -81,7 +81,7 @@ Variable transformée : Logarithme du nombre de nuitées
 - **Type de données :** Tableau sans géométrie
 - **Rôle :** Fourniture du nombre de nuitées touristiques par commune en 2025.
 
-### Arrêts de transports publics
+#### Arrêts de transports publics
 
 - **Nom de la couche :** `source__arrets_grisons`
 - **Nom du jeu de données :** `PointExploitation`
