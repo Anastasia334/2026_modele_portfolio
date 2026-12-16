@@ -42,7 +42,7 @@ Variable transformée : Logarithme du nombre de nuitées
 - **Nom de la couche :** `source_tlm_hoheitsgebiet`
 - **Nom du jeu de données :** `swissBOUNDARIES3D`
 - **Fournisseur :** swisstopo
-- **URL :** Non renseignée
+- **URL :** https://www.swisstopo.admin.ch/fr/modele-du-territoire-swissboundaries3d 
 - **Date de téléchargement :** 28.10.2026
 - **Type de données :** Couche vectorielle polygonale
 - **Système de coordonnées :** EPSG:2056
@@ -53,7 +53,7 @@ Variable transformée : Logarithme du nombre de nuitées
 - **Nom de la couche :** `source_tlm_kantonsgebiet_grisons`
 - **Nom du jeu de données :** `swissBOUNDARIES3D`
 - **Fournisseur :** swisstopo
-- **URL :** Non renseignée
+- **URL :** https://www.swisstopo.admin.ch/fr/modele-du-territoire-swissboundaries3d 
 - **Date de téléchargement :** 28.10.2026
 - **Type de données :** Couche vectorielle polygonale
 - **Système de coordonnées :** EPSG:2056
@@ -64,7 +64,7 @@ Variable transformée : Logarithme du nombre de nuitées
 - **Nom de la couche :** `source_remontees`
 - **Nom du jeu de données :** `transport_winter_2056`
 - **Fournisseur :** swisstopo
-- **URL :** Non renseignée
+- **URL :** https://data.geo.admin.ch/browser/index.html#/collections/ch.swisstopo.bahnen-winter/items/bahnen-winter 
 - **Date de téléchargement :** 29.10.2026
 - **Type de données :** Couche vectorielle linéaire
 - **Système de coordonnées :** EPSG:2056
@@ -83,10 +83,10 @@ Variable transformée : Logarithme du nombre de nuitées
 
 #### Arrêts de transports publics
 
-- **Nom de la couche :** `source__arrets_grisons`
+- **Nom de la couche :** `source_arrets_grisons`
 - **Nom du jeu de données :** `PointExploitation`
 - **Fournisseur :** Office fédéral des transports (OFT)
-- **URL :** data.geo.admin.ch
+- **URL :** https://data.geo.admin.ch/browser/#/collections/ch.bav.haltestellen-oev/items/haltestellen-oev
 - **Date de téléchargement :** 30.10.2026
 - **Type de données :** Couche vectorielle ponctuelle
 - **Système de coordonnées :** EPSG:2056
