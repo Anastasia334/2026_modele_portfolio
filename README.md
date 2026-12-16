@@ -14,20 +14,20 @@ Projet personnel de : Anastasia Fornara - UNIL, Géoninformatique II - semestre 
 ```
 
 
-# Répartition des nuitées touristiques dans les communes du canton des Grisons en 2025
+### Répartition des nuitées touristiques dans les communes du canton des Grisons en 2025
 
-## Question de recherche
+### Question de recherche
 
 Comment les communes des Grisons se répartissent-elles selon le nombre de nuitées touristiques en 2025, et dans quelle mesure cette répartition est-elle dépendante de la densité des remontées mécaniques et des arrêts de transports publics dans chaque commune ?
 
-## Hypothèses
+### Hypothèses
 
 - **H1 :** Les communes ayant une plus grande densité de remontées mécaniques sont également celles qui enregistrent un nombre plus élevé de nuitées touristiques.
 - **H2 :** La répartition des nuitées touristiques est spatialement inégale entre les communes du canton des Grisons.
 - **H3 :** L'attractivité touristique de certaines communes n'est pas expliquée uniquement par la présence de remontées mécaniques ou par la desserte en transports publics. D'autres facteurs peuvent également contribuer à leur attractivité touristique.
 - **H4 :** La densité des arrêts de transports publics par commune n'est pas associée de manière statistiquement significative au nombre de nuitées touristiques.
 
-## Variables
+### Variables
 
 Variable à expliquer : Nombre de nuitées touristiques
 
@@ -35,7 +35,7 @@ Variables explicatives : Densité des remontées mécaniques et Densité des arr
 
 Variable transformée : Logarithme du nombre de nuitées
 
-## Sources de données
+### Sources de données
 
 ### Limites administratives des communes
 
