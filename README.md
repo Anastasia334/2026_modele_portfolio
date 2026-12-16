@@ -91,3 +91,38 @@ Variable transformée : Logarithme du nombre de nuitées
 - **Type de données :** Couche vectorielle ponctuelle
 - **Système de coordonnées :** EPSG:2056
 - **Rôle :** Localisation des arrêts de transports publics et calcul de leur densité par commune.
+
+### Instructions d'exécution
+
+1. **Environnement Python**
+
+   Le notebook a été développé avec Python. Les bibliothèques nécessaires à son exécution sont `geopandas`, `pyogrio`, `pandas`, `numpy`, `matplotlib`, `statsmodels`, `scipy` et `scikit-learn`.
+
+   Les bibliothèques peuvent être installées à l'aide de la première cellule du notebook, qui contient la commande `%pip install`. Python 3.11 est recommandé.
+
+2. **Organisation des fichiers**
+
+   Avant l'exécution, placer le notebook `notebook_maitre.ipynb` et le fichier `data.gpkg` dans le même dossier de projet.
+
+   Le notebook utilise des chemins relatifs (`Path(".")`) pour accéder aux fichiers. Il n'est donc pas nécessaire de modifier les chemins d'accès si la structure du dossier est conservée.
+
+3. **Exécution du notebook**
+
+   Ouvrir `notebook_maitre.ipynb` dans Jupyter Notebook ou JupyterLab. Exécuter les cellules dans l'ordre, de haut en bas, en commençant par la cellule d'installation des bibliothèques et en poursuivant jusqu'à la dernière cellule.
+
+   Pour une exécution complète, utiliser la commande *Kernel > Restart Kernel and Run All Cells*. Cette opération permet de réinitialiser l'environnement Python et de réexécuter l'ensemble des étapes de l'analyse.
+
+   La graine aléatoire est fixée à `42` (`RANDOM_STATE = 42`) afin de garantir la reproductibilité de la séparation entre les données d'entraînement et de test.
+
+4. **Fichiers générés**
+
+   L'exécution du notebook produit le GeoPackage `data_analyse.gpkg`, qui contient les couches intermédiaires, le tableau d'analyse et les résultats géographiques de la modélisation.
+
+   Les tableaux de résultats sont également exportés au format CSV :
+   - `tableau_analyse.csv` : données utilisées pour la modélisation ;
+   - `tableau_residus.csv` : valeurs observées, prédites et résidus ;
+   - `tableau_intervalles_prediction.csv` : prédictions et intervalles de prédiction à 95 %.
+
+5. **Attention lors d'une nouvelle exécution**
+
+   Le GeoPackage de sortie peut contenir des couches issues d'exécutions précédentes. Pour effectuer une nouvelle exécution complète sans accumuler d'anciennes données ou de doublons, sauvegarder d'abord les résultats nécessaires, puis supprimer ou archiver `data_analyse.gpkg` avant de relancer le notebook. Le fichier source `data.gpkg` ne doit pas être supprimé.
