@@ -76,7 +76,7 @@ Variable transformée : Logarithme du nombre de nuitées
 - **Nom de la couche :** `source_nuitee`
 - **Nom du jeu de données :** `dvs_awt_econ_20250203`
 - **Fournisseur :** Amt für Wirtschaft und Tourismus (AWT), canton des Grisons
-- **URL :** data.gr.ch
+- **URL :** https://www.gr.ch/IT/istituzioni/amministrazione/dvs/awt/statistik/Tourismus/Seiten/Beherbergungsstatistik.aspx 
 - **Date de téléchargement :** 29.10.2026
 - **Type de données :** Tableau sans géométrie
 - **Rôle :** Fourniture du nombre de nuitées touristiques par commune en 2025.
