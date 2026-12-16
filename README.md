@@ -29,23 +29,15 @@ Comment les communes des Grisons se répartissent-elles selon le nombre de nuit�
 
 ## Variables
 
-### 3.1 Variable à expliquer
+Variable à expliquer : Nombre de nuitées touristiques
 
-**Nom :** Nombre de nuitées touristiques
+Variables explicatives : Densité des remontées mécaniques et Densité des arrêts de transports publics
 
-### 3.2 Variables explicatives
+Variable transformée : Logarithme du nombre de nuitées
 
-**Densité des remontées mécaniques**
+## Sources de données
 
-**Densité des arrêts de transports publics**
-
-### 3.3 Variable transformée
-
-**Nom :** Logarithme du nombre de nuitées
-
-## 4. Sources de données
-
-### 4.1 Limites administratives des communes
+### Limites administratives des communes
 
 - **Nom de la couche :** `source_tlm_hoheitsgebiet`
 - **Nom du jeu de données :** `swissBOUNDARIES3D`
@@ -56,7 +48,7 @@ Comment les communes des Grisons se répartissent-elles selon le nombre de nuit�
 - **Système de coordonnées :** EPSG:2056
 - **Rôle :** Délimitation des communes du canton des Grisons.
 
-### 4.2 Limites administratives du canton
+### Limites administratives du canton
 
 - **Nom de la couche :** `source_tlm_kantonsgebiet_grisons`
 - **Nom du jeu de données :** `swissBOUNDARIES3D`
@@ -67,7 +59,7 @@ Comment les communes des Grisons se répartissent-elles selon le nombre de nuit�
 - **Système de coordonnées :** EPSG:2056
 - **Rôle :** Délimitation du canton des Grisons et définition du domaine d'étude.
 
-### 4.3 Remontées mécaniques
+### Remontées mécaniques
 
 - **Nom de la couche :** `source_remontees`
 - **Nom du jeu de données :** `transport_winter_2056`
@@ -79,7 +71,7 @@ Comment les communes des Grisons se répartissent-elles selon le nombre de nuit�
 - **Types retenus :** `aerial_cableway`, `cable_car`, `chairlift`, `skilift`
 - **Rôle :** Localisation des remontées mécaniques et calcul de leur densité par commune.
 
-### 4.4 Nuitées touristiques
+### Nuitées touristiques
 
 - **Nom de la couche :** `source_nuitee`
 - **Nom du jeu de données :** `dvs_awt_econ_20250203`
@@ -89,7 +81,7 @@ Comment les communes des Grisons se répartissent-elles selon le nombre de nuit�
 - **Type de données :** Tableau sans géométrie
 - **Rôle :** Fourniture du nombre de nuitées touristiques par commune en 2025.
 
-### 4.5 Arrêts de transports publics
+### Arrêts de transports publics
 
 - **Nom de la couche :** `source__arrets_grisons`
 - **Nom du jeu de données :** `PointExploitation`
