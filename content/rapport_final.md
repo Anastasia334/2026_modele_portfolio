@@ -41,7 +41,58 @@ Enfin, les données relatives aux nuitées touristiques sont jointes aux donnée
 
 ## 2.3 Résultats
 
-La régression linéaire multiple a été réalisée sur 39 communes disposant de données sur les nuitées touristiques. La variable dépendante est le logarithme du nombre de nuitées (`log_nuitees`), tandis que les variables explicatives sont la densité des remontées mécaniques et celle des arrêts de transports publics.
+### Analyse exploratoire et corrélations
+
+L'analyse des corrélations de Pearson met en évidence une association positive entre le nombre de nuitées touristiques (exprimé en logarithme) et la densité des remontées mécaniques (r = 0,508 ; p = 0,000953). Une association positive est également observée avec la densité des arrêts de transports publics (r = 0,398 ; p = 0,0121). Ces résultats indiquent que les communes présentant une densité plus élevée de ces infrastructures tendent également à enregistrer davantage de nuitées touristiques.
+
+Les deux variables explicatives sont elles-mêmes positivement corrélées (r = 0,555 ; p = 0,000245). Cette relation reste modérée et ne révèle pas, à elle seule, un problème important de multicolinéarité. Le calcul du facteur d'inflation de la variance (VIF), dont les valeurs sont proches de 1,45 pour les deux variables, confirme ce constat.
+
+(Figures : matrice de corrélation de Pearson et graphiques des relations entre les variables explicatives et les nuitées touristiques — extrait du Notebook maître.)
+
+### Régression linéaire multiple
+
+La régression linéaire multiple a été réalisée sur 39 communes disposant de données complètes. La variable dépendante est le logarithme du nombre de nuitées touristiques (`log_nuitees`), tandis que les variables explicatives sont la densité des remontées mécaniques (`remontees_km2`) et celle des arrêts de transports publics (`arrets_km2`).
+
+Le modèle présente un coefficient de détermination R² de 0,278 et un R² ajusté de 0,238. Il explique ainsi environ 27,8 % de la variabilité du logarithme des nuitées touristiques. Le test global du modèle est statistiquement significatif (p = 0,00286), ce qui indique que les variables explicatives contribuent conjointement à expliquer la variable dépendante.
+
+La densité des remontées mécaniques présente une association positive et statistiquement significative avec les nuitées touristiques (coefficient = 4,5572 ; p = 0,0158, avec erreurs-types robustes HC3). En revanche, l'association avec la densité des arrêts de transports publics est positive, mais n'est pas statistiquement significative (coefficient = 0,7411 ; p = 0,4009).
+
+Ces résultats soutiennent l'hypothèse H1, selon laquelle les communes présentant une plus forte densité de remontées mécaniques enregistrent davantage de nuitées touristiques. Ils sont également compatibles avec H4, qui suppose l'absence d'une association statistiquement significative entre la densité des arrêts de transports publics et les nuitées. Toutefois, l'absence de significativité ne permet pas de conclure à une absence totale de relation.
+
+(Figure : coefficients estimés du modèle de régression et intervalles de confiance à 95 %.)
+
+### Évaluation des performances du modèle
+
+L'évaluation sur le jeu de test donne un R² de 0,334, un RMSE de 1,045 et un MAE de 0,858. Ces indicateurs montrent que le modèle présente une capacité explicative limitée à modérée et que des écarts subsistent entre les valeurs observées et les valeurs prédites du logarithme des nuitées touristiques.
+
+Le modèle parvient donc à identifier certaines tendances générales de la fréquentation touristique, notamment en relation avec la densité des remontées mécaniques. Cependant, ses performances montrent que les deux variables explicatives retenues ne suffisent pas à reproduire précisément les différences de fréquentation entre les communes.
+
+### Analyse spatiale des résidus
+
+La carte des résidus met en évidence une répartition géographique hétérogène des erreurs du modèle entre les communes des Grisons. Les résidus positifs, représentés en bleu, indiquent que le modèle sous-estime le logarithme des nuitées observées. Ils apparaissent notamment dans plusieurs communes de l'Engadine, telles que Scuol, Zernez, Davos et Arosa.
+
+À l'inverse, les résidus négatifs, représentés en rouge et en orange, indiquent une surestimation des nuitées par le modèle. Ils sont notamment visibles dans les communes de Lumnezia, Medel (Lucmagn), Obersaxen Mundaun et Avers. Les communes présentant des résidus proches de zéro, représentées en vert, montrent une meilleure correspondance entre les valeurs observées et prédites.
+
+Cette répartition suggère que le modèle ne présente pas la même précision dans toutes les régions du canton. Les écarts observés peuvent notamment être liés à des caractéristiques locales qui ne sont pas prises en compte dans la régression. La densité des remontées mécaniques et celle des arrêts de transports publics ne permettent donc pas, à elles seules, de rendre compte de toute la diversité de la fréquentation touristique.
+
+(Figure : carte de la répartition spatiale des résidus du modèle de régression.)
+
+### Prédictions et incertitude
+
+Les intervalles de prédiction à 95 % permettent d'estimer une plage de valeurs plausibles pour le nombre de nuitées touristiques de chaque commune, en tenant compte de l'incertitude associée aux prédictions individuelles.
+
+Ces intervalles sont calculés sur l'échelle logarithmique, puis retranscrits en nombre de nuitées à l'aide de la transformation inverse. Leur largeur varie selon les communes, ce qui traduit une incertitude différente d'une prédiction à l'autre. Les intervalles permettent ainsi de compléter les estimations ponctuelles en montrant que les valeurs prédites ne doivent pas être interprétées comme des valeurs exactes.
+
+(Figure : valeurs observées et prédites des nuitées touristiques avec intervalles de prédiction à 95 %.)
+
+### Discussion finale
+
+Les résultats de l'analyse mettent en évidence une répartition inégale des nuitées touristiques entre les communes des Grisons. La densité des remontées mécaniques apparaît comme un facteur positivement associé à la fréquentation touristique, ce qui va dans le sens de la première hypothèse. En revanche, aucune association statistiquement significative n'a été mise en évidence entre la densité des arrêts de transports publics et le nombre de nuitées, ce qui est compatible avec la quatrième hypothèse.
+
+Toutefois, le pouvoir explicatif du modèle reste limité, avec un R² de 0,278. Les deux variables retenues ne permettent donc pas d'expliquer l'ensemble des différences de fréquentation entre les communes. Ce constat rejoint la troisième hypothèse et souligne que l'attractivité touristique dépend probablement d'autres facteurs, tels que la capacité d'hébergement, la diversité des activités proposées ou la réputation des destinations.
+
+Dans l'ensemble, les résultats montrent que les infrastructures touristiques, en particulier les remontées mécaniques, contribuent à comprendre la répartition des nuitées, sans toutefois en expliquer toute la complexité. L'analyse reste néanmoins limitée par le nombre de communes étudiées (39) et par l'utilisation de données agrégées à l'échelle communale. Les relations observées doivent ainsi être interprétées comme des associations statistiques et non comme des relations de causalité.
+
 
 ![Graphique des résultats du modèle](img/output.png)
 *Figure 3 – Graphique des résultats du modèle
