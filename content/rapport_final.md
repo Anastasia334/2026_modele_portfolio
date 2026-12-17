@@ -36,7 +36,7 @@ Les nombres d'infrastructures sont ensuite associés aux polygones communaux par
 
 Enfin, les données relatives aux nuitées touristiques sont jointes aux données communales à l'aide du code BFS. Une transformation logarithmique du nombre de nuitées est appliquée afin de réduire l'asymétrie de sa distribution. Les communes sans valeur disponible pour les nuitées sont exclues du tableau d'analyse statistique.
 
-<img width="1398" height="995" alt="image" src="https://github.com/user-attachments/assets/39f64906-889d-41bd-a8ed-54eb6e61c24a" />
+![Chaine de pré-traitements](./img/Chaine_pretraitements.png)
 
 ## 2.3 Résultats
 
