@@ -8,7 +8,7 @@ L'objectif de ce projet est d'analyser la répartition spatiale des nuitées tou
 
 ![Carte des nuitées](./img/Carte_nuitees.png)
 
-*Figure 1 – Répartition spatiale des nuitées touristiques dans les communes du canton des Grisons en 2025. 
+*Figure 1 – Répartition spatiale des nuitées touristiques dans les communes du canton des Grisons en 2025 réalisé avec QGIS
 
 
 La question de recherche est la suivante :
@@ -44,6 +44,7 @@ Enfin, les données relatives aux nuitées touristiques sont jointes aux donnée
 La régression linéaire multiple a été réalisée sur 39 communes disposant de données sur les nuitées touristiques. La variable dépendante est le logarithme du nombre de nuitées (`log_nuitees`), tandis que les variables explicatives sont la densité des remontées mécaniques et celle des arrêts de transports publics.
 
 ![Graphique des résultats du modèle](img/output.png)
+*Figure 3 – Graphique des résultats du modèle
 
 Le modèle présente un coefficient de détermination R² de 0,278 et un R² ajusté de 0,238. Il explique ainsi environ 27,8 % de la variabilité du logarithme des nuitées touristiques. Le test global du modèle est statistiquement significatif (p = 0,00286).
 
@@ -54,6 +55,9 @@ Ces résultats soutiennent l'hypothèse H1 et sont compatibles avec H4. Ils mont
 ##### Répartition spatiale des résidus
 
 La représentation spatiale des résidus permet d'identifier les communes pour lesquelles le modèle tend à surestimer ou à sous-estimer le nombre de nuitées touristiques. Les résidus positifs indiquent une sous-estimation des valeurs observées par le modèle, tandis que les résidus négatifs indiquent une surestimation. Les résidus proches de zéro correspondent à des prédictions plus proches des valeurs observées.
+
+![Carte des residus](img/Carte_residus.png) 
+*Figure 4 – Carte des résidus réalisé avec QGIS
 
 Cette carte complète l'évaluation statistique du modèle par une analyse géographique de ses erreurs et permet d'examiner si certaines communes ou régions présentent des écarts particulièrement importants entre les valeurs observées et prédites.
 
