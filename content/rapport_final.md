@@ -6,7 +6,8 @@ Le canton des Grisons, situé dans le sud-est de la Suisse, constitue une régio
 
 L'objectif de ce projet est d'analyser la répartition spatiale des nuitées touristiques dans les communes du canton des Grisons en 2025 et d'examiner leur relation avec la densité des remontées mécaniques et des arrêts de transports publics.
 
-cRépartition spatiale des nuitées touristiques dans les communes du canton des Grisons en 2025 réalisé avec QGIS
+![Carte des nuitées](./img/Carte_nuitees.png)
+*Figure 1 – Répartition spatiale des nuitées touristiques dans les communes du canton des Grisons en 2025 réalisé avec QGIS
 
 
 La question de recherche est la suivante :
@@ -51,7 +52,7 @@ L'analyse des corrélations de Pearson met en évidence une association positive
 Les deux variables explicatives sont elles-mêmes positivement corrélées (r = 0,555 ; p = 0,000245). Cette relation reste modérée et ne révèle pas, à elle seule, un problème important de multicolinéarité. Le calcul du facteur d'inflation de la variance (VIF), dont les valeurs sont proches de 1,45 pour les deux variables, confirme ce constat.
 
 ![Graphique des résultats du modèle](img/output.png)
-*Figure 3 – Graphique des résultats du modèle
+*Figure 4 – Graphique des résultats du modèle
 
 
 ### Régression linéaire multiple
@@ -63,8 +64,6 @@ Le modèle présente un coefficient de détermination R² de 0,278 et un R² aju
 La densité des remontées mécaniques présente une association positive et statistiquement significative avec les nuitées touristiques (coefficient = 4,5572 ; p = 0,0158, avec erreurs-types robustes HC3). En revanche, l'association avec la densité des arrêts de transports publics est positive, mais n'est pas statistiquement significative (coefficient = 0,7411 ; p = 0,4009).
 
 Ces résultats soutiennent l'hypothèse H1, selon laquelle les communes présentant une plus forte densité de remontées mécaniques enregistrent davantage de nuitées touristiques. Ils sont également compatibles avec H4, qui suppose l'absence d'une association statistiquement significative entre la densité des arrêts de transports publics et les nuitées. Toutefois, l'absence de significativité ne permet pas de conclure à une absence totale de relation.
-
-(Figure : coefficients estimés du modèle de régression et intervalles de confiance à 95 %.)
 
 ### Évaluation des performances du modèle
 
@@ -81,7 +80,7 @@ La carte des résidus met en évidence une répartition géographique hétérog�
 Cette répartition suggère que le modèle ne présente pas la même précision dans toutes les régions du canton. Les écarts observés peuvent notamment être liés à des caractéristiques locales qui ne sont pas prises en compte dans la régression. La densité des remontées mécaniques et celle des arrêts de transports publics ne permettent donc pas, à elles seules, de rendre compte de toute la diversité de la fréquentation touristique.
 
 ![Carte des residus](img/Carte_residus.png) 
-*Figure 4 – Carte des résidus réalisé avec QGIS
+*Figure 5 – Carte des résidus réalisé avec QGIS
 
 
 ### Prédictions et incertitude
@@ -91,8 +90,7 @@ Les intervalles de prédiction à 95 % permettent d'estimer une plage de valeurs
 Ces intervalles sont calculés sur l'échelle logarithmique, puis retranscrits en nombre de nuitées à l'aide de la transformation inverse. Leur largeur varie selon les communes, ce qui traduit une incertitude différente d'une prédiction à l'autre. Les intervalles permettent ainsi de compléter les estimations ponctuelles en montrant que les valeurs prédites ne doivent pas être interprétées comme des valeurs exactes.
 
 ![Predictions](./img/image.png)
-
-*Figure 1 – valeurs observées et prédites pour chaque commune des nuitées touristiques avec intervalles de prédiction à 95 %
+*Figure 6 – valeurs observées et prédites pour chaque commune des nuitées touristiques avec intervalles de prédiction à 95 %
 
 
 ### Discussion finale
