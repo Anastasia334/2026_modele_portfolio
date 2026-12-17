@@ -87,7 +87,7 @@ Cette répartition suggère que le modèle ne présente pas la même précision 
 
 Les intervalles de prédiction à 95 % permettent d'estimer une plage de valeurs plausibles pour le nombre de nuitées touristiques de chaque commune, en tenant compte de l'incertitude associée aux prédictions individuelles.
 
-Ces intervalles sont calculés sur l'échelle logarithmique, puis retranscrits en nombre de nuitées à l'aide de la transformation inverse. Leur largeur varie selon les communes, ce qui traduit une incertitude différente d'une prédiction à l'autre. Les intervalles permettent ainsi de compléter les estimations ponctuelles en montrant que les valeurs prédites ne doivent pas être interprétées comme des valeurs exactes.
+Ces intervalles sont calculés sur l'échelle logarithmique. Leur longueur varie selon les communes, ce qui traduit une incertitude différente d'une prédiction à l'autre. Les intervalles permettent ainsi de compléter les estimations ponctuelles en montrant que les valeurs prédites ne doivent pas être interprétées comme des valeurs exactes.
 
 ![Predictions](./img/image.png)
 *Figure 6 – valeurs observées et prédites pour chaque commune des nuitées touristiques avec intervalles de prédiction à 95 %
