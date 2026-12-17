@@ -47,6 +47,9 @@ L'analyse des corrélations de Pearson met en évidence une association positive
 
 Les deux variables explicatives sont elles-mêmes positivement corrélées (r = 0,555 ; p = 0,000245). Cette relation reste modérée et ne révèle pas, à elle seule, un problème important de multicolinéarité. Le calcul du facteur d'inflation de la variance (VIF), dont les valeurs sont proches de 1,45 pour les deux variables, confirme ce constat.
 
+![Graphique des résultats du modèle](img/output.png)
+*Figure 3 – Graphique des résultats du modèle
+
 (Figures : matrice de corrélation de Pearson et graphiques des relations entre les variables explicatives et les nuitées touristiques — extrait du Notebook maître.)
 
 ### Régression linéaire multiple
@@ -75,7 +78,8 @@ La carte des résidus met en évidence une répartition géographique hétérog�
 
 Cette répartition suggère que le modèle ne présente pas la même précision dans toutes les régions du canton. Les écarts observés peuvent notamment être liés à des caractéristiques locales qui ne sont pas prises en compte dans la régression. La densité des remontées mécaniques et celle des arrêts de transports publics ne permettent donc pas, à elles seules, de rendre compte de toute la diversité de la fréquentation touristique.
 
-(Figure : carte de la répartition spatiale des résidus du modèle de régression.)
+![Carte des residus](img/Carte_residus.png) 
+*Figure 4 – Carte des résidus réalisé avec QGIS
 
 ### Prédictions et incertitude
 
@@ -92,27 +96,6 @@ Les résultats de l'analyse mettent en évidence une répartition inégale des n
 Toutefois, le pouvoir explicatif du modèle reste limité, avec un R² de 0,278. Les deux variables retenues ne permettent donc pas d'expliquer l'ensemble des différences de fréquentation entre les communes. Ce constat rejoint la troisième hypothèse et souligne que l'attractivité touristique dépend probablement d'autres facteurs, tels que la capacité d'hébergement, la diversité des activités proposées ou la réputation des destinations.
 
 Dans l'ensemble, les résultats montrent que les infrastructures touristiques, en particulier les remontées mécaniques, contribuent à comprendre la répartition des nuitées, sans toutefois en expliquer toute la complexité. L'analyse reste néanmoins limitée par le nombre de communes étudiées (39) et par l'utilisation de données agrégées à l'échelle communale. Les relations observées doivent ainsi être interprétées comme des associations statistiques et non comme des relations de causalité.
-
-
-![Graphique des résultats du modèle](img/output.png)
-*Figure 3 – Graphique des résultats du modèle
-
-Le modèle présente un coefficient de détermination R² de 0,278 et un R² ajusté de 0,238. Il explique ainsi environ 27,8 % de la variabilité du logarithme des nuitées touristiques. Le test global du modèle est statistiquement significatif (p = 0,00286).
-
-La densité des remontées mécaniques présente une association positive et statistiquement significative avec les nuitées touristiques (coefficient = 4,5572 ; p = 0,0158). En revanche, l'association avec la densité des arrêts de transports publics n'est pas statistiquement significative (coefficient = 0,7411 ; p = 0,4009).
-
-Ces résultats soutiennent l'hypothèse H1 et sont compatibles avec H4. Ils montrent également que les deux variables explicatives ne suffisent pas à expliquer l'ensemble des différences de fréquentation touristique entre les communes, ce qui est cohérent avec H3.
-
-
-La représentation spatiale des résidus permet d'identifier les communes pour lesquelles le modèle tend à surestimer ou à sous-estimer le nombre de nuitées touristiques. Les résidus positifs indiquent une sous-estimation des valeurs observées par le modèle, tandis que les résidus négatifs indiquent une surestimation. Les résidus proches de zéro correspondent à des prédictions plus proches des valeurs observées.
-
-![Carte des residus](img/Carte_residus.png) 
-*Figure 4 – Carte des résidus réalisé avec QGIS
-
-
-La carte met en évidence une répartition géographique hétérogène des résidus entre les communes des Grisons. Les résidus positifs, représentés en bleu, indiquent que le modèle sous-estime le logarithme des nuitées touristiques observées. Ils sont notamment visibles dans plusieurs communes de l'Engadine, comme Scuol, Zernez, Davos et Arosa. À l'inverse, les résidus négatifs, représentés en rouge et en orange, indiquent une surestimation des nuitées par le modèle. Ils apparaissent notamment dans des communes comme Lumnezia, Medel (Lucmagn), Obersaxen Mundaun et Avers.
-
-Les communes présentant des résidus proches de zéro, représentées en vert, montrent une meilleure correspondance entre les valeurs observées et prédites. La carte révèle ainsi que le modèle ne présente pas la même précision dans toutes les régions du canton. Certaines communes enregistrent des écarts relativement importants, ce qui suggère que la densité des remontées mécaniques et celle des arrêts de transports publics ne suffisent pas à rendre compte de toute la variabilité spatiale des nuitées touristiques. D'autres facteurs locaux, non intégrés dans le modèle, peuvent également contribuer à expliquer ces différences.
 
 ## 2.4 Données et métadonnées
 
