@@ -51,6 +51,12 @@ La densité des remontées mécaniques présente une association positive et sta
 
 Ces résultats soutiennent l'hypothèse H1 et sont compatibles avec H4. Ils montrent également que les deux variables explicatives ne suffisent pas à expliquer l'ensemble des différences de fréquentation touristique entre les communes, ce qui est cohérent avec H3.
 
+##### Répartition spatiale des résidus
+
+La représentation spatiale des résidus permet d'identifier les communes pour lesquelles le modèle tend à surestimer ou à sous-estimer le nombre de nuitées touristiques. Les résidus positifs indiquent une sous-estimation des valeurs observées par le modèle, tandis que les résidus négatifs indiquent une surestimation. Les résidus proches de zéro correspondent à des prédictions plus proches des valeurs observées.
+
+Cette carte complète l'évaluation statistique du modèle par une analyse géographique de ses erreurs et permet d'examiner si certaines communes ou régions présentent des écarts particulièrement importants entre les valeurs observées et prédites.
+
 ## 2.4 Données et métadonnées
 
 L'ensemble du projet est organisé dans un GeoPackage (`data_analyse.gpkg`), qui regroupe les couches sources, les couches intermédiaires et les résultats de l'analyse.
