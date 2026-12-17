@@ -39,9 +39,14 @@ Enfin, les données relatives aux nuitées touristiques sont jointes aux donnée
 ![Chaine de pré-traitements](./img/Chaine_pretraitements.png)
 *Figure 2 – Chaine de pré-traitements des données
 
+
 ## 2.3 Résultats
 
 ### Analyse exploratoire et corrélations
+
+![Matrice de corrélation de Pearson](img/matrice.png)
+*Figure 3 – Graphique des résultats du modèle
+
 
 L'analyse des corrélations de Pearson met en évidence une association positive entre le nombre de nuitées touristiques (exprimé en logarithme) et la densité des remontées mécaniques (r = 0,508 ; p = 0,000953). Une association positive est également observée avec la densité des arrêts de transports publics (r = 0,398 ; p = 0,0121). Ces résultats indiquent que les communes présentant une densité plus élevée de ces infrastructures tendent également à enregistrer davantage de nuitées touristiques.
 
@@ -50,7 +55,6 @@ Les deux variables explicatives sont elles-mêmes positivement corrélées (r = 
 ![Graphique des résultats du modèle](img/output.png)
 *Figure 3 – Graphique des résultats du modèle
 
-(Figures : matrice de corrélation de Pearson et graphiques des relations entre les variables explicatives et les nuitées touristiques — extrait du Notebook maître.)
 
 ### Régression linéaire multiple
 
@@ -80,6 +84,7 @@ Cette répartition suggère que le modèle ne présente pas la même précision 
 
 ![Carte des residus](img/Carte_residus.png) 
 *Figure 4 – Carte des résidus réalisé avec QGIS
+
 
 ### Prédictions et incertitude
 
