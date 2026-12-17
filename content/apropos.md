@@ -7,4 +7,4 @@
 :align: left
 ```
 \
-Je suis étudiante en bachelor en géographie, environnement et sociétés à l'UNIL, avec un intérêt particulier pour l'environnement et les pratiques socales.
+Je suis Anastasia Fornara, une étudiante du bachelor en géographie, environnement et sociétés à l'UNIL, avec un intérêt particulier pour l'environnement et toutes pratiques sociales qui lui concernent.
