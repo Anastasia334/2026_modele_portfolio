@@ -5,6 +5,7 @@
 Le canton des Grisons, situé dans le sud-est de la Suisse, constitue une région touristique importante, notamment grâce à ses stations de montagne, à ses remontées mécaniques et à son réseau de transports publics. Les communes présentent toutefois des niveaux d'attractivité touristique différents, qui peuvent être liés à la présence et à la densité de ces infrastructures.
 
 L'objectif de ce projet est d'analyser la répartition spatiale des nuitées touristiques dans les communes du canton des Grisons en 2025 et d'examiner leur relation avec la densité des remontées mécaniques et des arrêts de transports publics.
+<img src="img/carte_nuitees.png" alt="Carte des nuitées" width="900">
 
 ![Carte des nuitées](./img/Carte_nuitees.png)
 *Figure 1 – Répartition spatiale des nuitées touristiques dans les communes du canton des Grisons en 2025 réalisé avec QGIS
