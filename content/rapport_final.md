@@ -52,18 +52,25 @@ La densité des remontées mécaniques présente une association positive et sta
 
 Ces résultats soutiennent l'hypothèse H1 et sont compatibles avec H4. Ils montrent également que les deux variables explicatives ne suffisent pas à expliquer l'ensemble des différences de fréquentation touristique entre les communes, ce qui est cohérent avec H3.
 
-##### Répartition spatiale des résidus
 
 La représentation spatiale des résidus permet d'identifier les communes pour lesquelles le modèle tend à surestimer ou à sous-estimer le nombre de nuitées touristiques. Les résidus positifs indiquent une sous-estimation des valeurs observées par le modèle, tandis que les résidus négatifs indiquent une surestimation. Les résidus proches de zéro correspondent à des prédictions plus proches des valeurs observées.
 
 ![Carte des residus](img/Carte_residus.png) 
 *Figure 4 – Carte des résidus réalisé avec QGIS
 
-Cette carte complète l'évaluation statistique du modèle par une analyse géographique de ses erreurs et permet d'examiner si certaines communes ou régions présentent des écarts particulièrement importants entre les valeurs observées et prédites.
+
+La carte met en évidence une répartition géographique hétérogène des résidus entre les communes des Grisons. Les résidus positifs, représentés en bleu, indiquent que le modèle sous-estime le logarithme des nuitées touristiques observées. Ils sont notamment visibles dans plusieurs communes de l'Engadine, comme Scuol, Zernez, Davos et Arosa. À l'inverse, les résidus négatifs, représentés en rouge et en orange, indiquent une surestimation des nuitées par le modèle. Ils apparaissent notamment dans des communes comme Lumnezia, Medel (Lucmagn), Obersaxen Mundaun et Avers.
+
+Les communes présentant des résidus proches de zéro, représentées en vert, montrent une meilleure correspondance entre les valeurs observées et prédites. La carte révèle ainsi que le modèle ne présente pas la même précision dans toutes les régions du canton. Certaines communes enregistrent des écarts relativement importants, ce qui suggère que la densité des remontées mécaniques et celle des arrêts de transports publics ne suffisent pas à rendre compte de toute la variabilité spatiale des nuitées touristiques. D'autres facteurs locaux, non intégrés dans le modèle, peuvent également contribuer à expliquer ces différences.
 
 ## 2.4 Données et métadonnées
 
-L'ensemble du projet est organisé dans un GeoPackage (`data_analyse.gpkg`), qui regroupe les couches sources, les couches intermédiaires et les résultats de l'analyse.
+Le projet est organisé dans un dossier regroupant les données géographiques sources, les couches issues des traitements, les résultats de l'analyse et les fichiers nécessaires à la reproduction de l'étude.
 
-Les tableaux statistiques sont également exportés au format CSV, notamment le tableau d'analyse, les résidus et les intervalles de prédiction.
+Le dossier contient notamment `data.gpkg`, qui regroupe les couches géographiques et les données sources, ainsi que `data_analyse.gpkg`, qui contient les couches produites au cours des différentes étapes de pré-traitement et d'analyse. Ces couches comprennent notamment le domaine d'étude, les infrastructures de transport préparées, le tableau d'analyse des communes et les résultats du modèle de régression, dont la couche des résidus.
 
+Les résultats statistiques sont également exportés sous forme de fichiers CSV, notamment `tableau_analyse.csv`, `tableau_residus.csv` et `tableau_intervalles_prediction.csv`. Le projet comprend aussi le notebook maître, qui rassemble les étapes de préparation des données, d'analyse exploratoire, de modélisation statistique et de production des résultats, ainsi qu'un fichier `README.md` présentant la question de recherche, les hypothèses, les sources de données et les instructions d'exécution.
+
+La reproduction de l'analyse est possible en suivant les instructions du README et en exécutant les cellules du notebook dans l'ordre, depuis le dossier du projet. L'utilisation de chemins relatifs facilite son déplacement et sa réutilisation dans un autre environnement.
+
+Cette organisation s'inscrit dans les principes FAIR, en favorisant la recherche, l'accessibilité, l'interopérabilité et la réutilisation des données et des traitements. Elle repose notamment sur l'utilisation de formats ouverts comme le GeoPackage et le CSV, la documentation des sources de données et la mise à disposition d'une procédure d'exécution reproductible.
