@@ -8,7 +8,7 @@ L'objectif de ce projet est d'analyser la répartition spatiale des nuitées tou
 
 ![Carte des nuitées](./img/Carte_nuitees.png)
 
-*Figure 1 – Répartition spatiale des nuitées touristiques dans les communes du canton des Grisons en 2025. Source : Amt für Wirtschaft und Tourismus.*
+*Figure 1 – Répartition spatiale des nuitées touristiques dans les communes du canton des Grisons en 2025. 
 
 
 La question de recherche est la suivante :
