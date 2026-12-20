@@ -10,7 +10,13 @@ Projet personnel de : Anastasia Fornara - UNIL, Géoninformatique II - semestre 
 │   ├── notebook_maitre.ipynb
 │   ├── rapport_final.md
 │   └── img
-│      └── Carte_residus.png
+│      ├── Carte_nuitees.png
+│      ├── Carte_residus.png
+│      ├── Chaine_pretraitements.png
+│      ├── image.png
+│      ├── ma_photo.png
+│      ├── matrice.png
+│      └── output.png
 ```
 
 
