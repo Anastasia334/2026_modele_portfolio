@@ -129,8 +129,8 @@ Variable transformée : Logarithme du nombre de nuitées
    - `tableau_residus.csv` : valeurs observées, prédites et résidus ;
    - `tableau_intervalles_prediction.csv` : prédictions et intervalles de prédiction à 95 %.
 
-Le projet complet est empaqueté et disponible au téléchargement dans un dossier regroupant les données géographiques sources, les couches issues des traitements, les résultats de l'analyse et les fichiers nécessaires à la reproduction de l'étude disponible au lien https://unils-my.sharepoint.com/:u:/r/personal/anastasia_fornara_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fanastasia%5Ffornara%5Funil%5Fch%2FDocuments%2FTERZO%20ANNO%2Fgeoinformatique%20II%2FFornara%5FAnastasia%5Fprojet%2Ezip&parent=%2Fpersonal%2Fanastasia%5Ffornara%5Funil%5Fch%2FDocuments%2FTERZO%20ANNO%2Fgeoinformatique%20II&share=cQpd4OcRP4KfR6umJ%5FlMjK7FEgUDtC0EFFzoItHmWo6cdDfoNw
-
+Le projet complet est empaqueté et disponible au téléchargement dans un dossier regroupant les données géographiques sources, les couches issues des traitements, les résultats de l'analyse et les fichiers nécessaires à la reproduction de l'étude disponible au lien
+https://unils-my.sharepoint.com/:u:/r/personal/anastasia_fornara_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fanastasia%5Ffornara%5Funil%5Fch%2FDocuments%2FTERZO%20ANNO%2Fgeoinformatique%20II%2FFornara%5FAnastasia%5Fprojet%2Ezip&parent=%2Fpersonal%2Fanastasia%5Ffornara%5Funil%5Fch%2FDocuments%2FTERZO%20ANNO%2Fgeoinformatique%20II&share=cQqOj1H2EAReQZNKwfjCEFpfEgUDeYMh4nqbHFov7WyN2%2DnU1g 
 5. **Attention lors d'une nouvelle exécution**
 
    Le GeoPackage de sortie peut contenir des couches issues d'exécutions précédentes. Pour effectuer une nouvelle exécution complète sans accumuler d'anciennes données ou de doublons, sauvegarder d'abord les résultats nécessaires, puis supprimer ou archiver `data_analyse.gpkg` avant de relancer le notebook. Le fichier source `data.gpkg` ne doit pas être supprimé.
