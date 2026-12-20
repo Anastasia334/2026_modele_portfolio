@@ -49,7 +49,7 @@ Enfin, les données relatives aux nuitées touristiques sont jointes aux donnée
 
 L'analyse des corrélations de Pearson met en évidence une association positive entre le nombre de nuitées touristiques (exprimé en logarithme) et la densité des remontées mécaniques (r = 0,508 ; p = 0,000953). Une association positive est également observée avec la densité des arrêts de transports publics (r = 0,398 ; p = 0,0121). Ces résultats indiquent que les communes présentant une densité plus élevée de ces infrastructures tendent également à enregistrer davantage de nuitées touristiques.
 
-Les deux variables explicatives sont elles-mêmes positivement corrélées (r = 0,555 ; p = 0,000245). Cette relation reste modérée et ne révèle pas, à elle seule, un problème important de multicolinéarité. Le calcul du facteur d'inflation de la variance (VIF), dont les valeurs sont proches de 1,45 pour les deux variables, confirme ce constat.
+Les deux variables explicatives sont elles-mêmes positivement corrélées (r = 0,555 ; p = 0,000245). Cette relation reste modérée et ne révèle pas, à elle seule, un problème important de multicolinéarité. Le calcul du facteur d'inflation de la variance (VIF), dont les valeurs sont proches de 2.283 pour les deux variables, confirme ce constat.
 
 ![Graphique des résultats du modèle](img/output.png)
 *Figure 4 – Graphique des résultats du modèle
