@@ -61,7 +61,7 @@ La régression linéaire multiple a été réalisée sur 39 communes disposant d
 
 Le modèle présente un coefficient de détermination R² de 0,278 et un R² ajusté de 0,238. Il explique ainsi environ 27,8 % de la variabilité du logarithme des nuitées touristiques. Le test global du modèle est statistiquement significatif (p = 0,00286), ce qui indique que les variables explicatives contribuent conjointement à expliquer la variable dépendante.
 
-La densité des remontées mécaniques présente une association positive et statistiquement significative avec les nuitées touristiques (coefficient = 4,5572 ; p = 0,0158, avec erreurs-types robustes HC3). En revanche, l'association avec la densité des arrêts de transports publics est positive, mais n'est pas statistiquement significative (coefficient = 0,7411 ; p = 0,4009).
+La densité des remontées mécaniques présente une association positive et statistiquement significative avec les nuitées touristiques (coefficient = 4,5572 ; p = 0,020). En revanche, l'association avec la densité des arrêts de transports publics est positive, mais n'est pas statistiquement significative (coefficient = 0,7411 ; p = 0,332).
 
 Ces résultats soutiennent l'hypothèse H1, selon laquelle les communes présentant une plus forte densité de remontées mécaniques enregistrent davantage de nuitées touristiques. Ils sont également compatibles avec H4, qui suppose l'absence d'une association statistiquement significative entre la densité des arrêts de transports publics et les nuitées. Toutefois, l'absence de significativité ne permet pas de conclure à une absence totale de relation.
 
