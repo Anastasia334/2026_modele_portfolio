@@ -109,7 +109,8 @@ Dans l'ensemble, les résultats montrent que les infrastructures touristiques, e
 
 ## 2.4 Données et métadonnées
 
-Le projet complet est empaqueté et disponible au téléchargement dans un dossier regroupant les données géographiques sources, les couches issues des traitements, les résultats de l'analyse et les fichiers nécessaires à la reproduction de l'étude disponible au lien https://unils-my.sharepoint.com/:u:/r/personal/anastasia_fornara_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fanastasia%5Ffornara%5Funil%5Fch%2FDocuments%2FTERZO%20ANNO%2Fgeoinformatique%20II%2FFornara%5FAnastasia%5Fprojet%2Ezip&parent=%2Fpersonal%2Fanastasia%5Ffornara%5Funil%5Fch%2FDocuments%2FTERZO%20ANNO%2Fgeoinformatique%20II&share=cQpd4OcRP4KfR6umJ%5FlMjK7FEgUDtC0EFFzoItHmWo6cdDfoNw 
+Le projet complet est empaqueté et disponible au téléchargement dans un dossier regroupant les données géographiques sources, les couches issues des traitements, les résultats de l'analyse et les fichiers nécessaires à la reproduction de l'étude disponible au lien
+https://unils-my.sharepoint.com/:u:/r/personal/anastasia_fornara_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fanastasia%5Ffornara%5Funil%5Fch%2FDocuments%2FTERZO%20ANNO%2Fgeoinformatique%20II%2FFornara%5FAnastasia%5Fprojet%2Ezip&parent=%2Fpersonal%2Fanastasia%5Ffornara%5Funil%5Fch%2FDocuments%2FTERZO%20ANNO%2Fgeoinformatique%20II&share=cQqOj1H2EAReQZNKwfjCEFpfEgUDeYMh4nqbHFov7WyN2%2DnU1g 
 
 Le dossier contient notamment `data.gpkg`, qui regroupe les couches géographiques et les données sources, ainsi que `data_analyse.gpkg`, qui contient les couches produites au cours des différentes étapes de pré-traitement et d'analyse. Ces couches comprennent notamment le domaine d'étude, les infrastructures de transport préparées, le tableau d'analyse des communes et les résultats du modèle de régression, dont la couche des résidus.
 
