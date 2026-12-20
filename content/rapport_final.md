@@ -7,7 +7,8 @@ Le canton des Grisons, situé dans le sud-est de la Suisse, constitue une régio
 L'objectif de ce projet est d'analyser la répartition spatiale des nuitées touristiques dans les communes du canton des Grisons en 2025 et d'examiner leur relation avec la densité des remontées mécaniques et des arrêts de transports publics.
 
 ![Carte des nuitées](./img/Carte_nuitees.png)
-*Figure 1 – Répartition spatiale des nuitées touristiques dans les communes du canton des Grisons en 2025 réalisé avec QGIS
+
+Figure 1 – Répartition spatiale des nuitées touristiques dans les communes du canton des Grisons en 2025 réalisé avec QGIS
 
 
 La question de recherche est la suivante :
@@ -36,7 +37,8 @@ Les nombres d'infrastructures sont ensuite associés aux polygones communaux par
 Enfin, les données relatives aux nuitées touristiques sont jointes aux données communales à l'aide du code BFS. Une transformation logarithmique du nombre de nuitées est appliquée afin de réduire l'asymétrie de sa distribution. Les communes sans valeur disponible pour les nuitées sont exclues du tableau d'analyse statistique.
 
 ![Chaine de pré-traitements](./img/Chaine_pretraitements.png)
-*Figure 2 – Chaine de pré-traitements des données
+
+Figure 2 – Chaine de pré-traitements des données
 
 
 ## 2.3 Résultats
@@ -44,7 +46,8 @@ Enfin, les données relatives aux nuitées touristiques sont jointes aux donnée
 ### Analyse exploratoire et corrélations
 
 ![Matrice de corrélation de Pearson](img/matrice.png)
-*Figure 3 – Graphique des résultats du modèle
+
+Figure 3 – Graphique des résultats du modèle
 
 
 L'analyse des corrélations de Pearson met en évidence une association positive entre le nombre de nuitées touristiques (exprimé en logarithme) et la densité des remontées mécaniques (r = 0,508 ; p = 0,000953). Une association positive est également observée avec la densité des arrêts de transports publics (r = 0,398 ; p = 0,0121). Ces résultats indiquent que les communes présentant une densité plus élevée de ces infrastructures tendent également à enregistrer davantage de nuitées touristiques.
@@ -52,7 +55,8 @@ L'analyse des corrélations de Pearson met en évidence une association positive
 Les deux variables explicatives sont elles-mêmes positivement corrélées (r = 0,555 ; p = 0,000245). Cette relation reste modérée et ne révèle pas, à elle seule, un problème important de multicolinéarité. Le calcul du facteur d'inflation de la variance (VIF), dont les valeurs sont proches de 2.283 pour les deux variables, confirme ce constat.
 
 ![Graphique des résultats du modèle](img/output.png)
-*Figure 4 – Graphique des résultats du modèle
+
+Figure 4 – Graphique des résultats du modèle
 
 
 ### Régression linéaire multiple
@@ -80,7 +84,8 @@ La carte des résidus met en évidence une répartition géographique hétérog�
 Cette répartition suggère que le modèle ne présente pas la même précision dans toutes les régions du canton. Les écarts observés peuvent notamment être liés à des caractéristiques locales qui ne sont pas prises en compte dans la régression. La densité des remontées mécaniques et celle des arrêts de transports publics ne permettent donc pas, à elles seules, de rendre compte de toute la diversité de la fréquentation touristique.
 
 ![Carte des residus](img/Carte_residus.png) 
-*Figure 5 – Carte des résidus réalisé avec QGIS
+
+Figure 5 – Carte des résidus réalisé avec QGIS
 
 
 ### Prédictions et incertitude
@@ -90,7 +95,8 @@ Les intervalles de prédiction à 95 % permettent d'estimer une plage de valeurs
 Ces intervalles sont calculés sur l'échelle logarithmique. Leur longueur varie selon les communes, ce qui traduit une incertitude différente d'une prédiction à l'autre. Les intervalles permettent ainsi de compléter les estimations ponctuelles en montrant que les valeurs prédites ne doivent pas être interprétées comme des valeurs exactes.
 
 ![Predictions](./img/image.png)
-*Figure 6 – valeurs observées et prédites pour chaque commune des nuitées touristiques avec intervalles de prédiction à 95 %
+
+Figure 6 – valeurs observées et prédites pour chaque commune des nuitées touristiques avec intervalles de prédiction à 95 %
 
 
 ### Discussion finale
